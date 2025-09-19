@@ -1,0 +1,31 @@
+.navbar{
+    display:flex;
+    flex-direction: row;
+    align-items:center;
+    justify-content:space-between;
+    background-color: var(--navbar-color);
+    /* padding:10px 20px; */
+    position: relative;
+    box-shadow: var(--nav-shaddow);
+    z-index: 10;
+    
+    
+}
+h1{
+    font-size: 50px;
+    color:var(--title-color);
+    
+}
+
+.btn{
+    border:none;
+    cursor:pointer;
+    font-size: 30px;
+    background: transparent;
+    color: var(--icon-color);
+   
+
+}
+.btn:hover{
+    background: none;
+}

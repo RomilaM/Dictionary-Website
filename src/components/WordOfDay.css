@@ -1,0 +1,17 @@
+h2{
+    font-size: 50px;
+    font-weight: 200;
+    margin-top: 40px;
+    color: var(--heading-color);
+}
+h2+p{
+    font-size: 30px;
+    margin-top:60;
+    color: var(--subheading-color);
+    
+}
+p{
+    padding:9px;
+    font-size: 25px;
+    color: var(--text-color);
+}

@@ -1,0 +1,49 @@
+:root{
+  --bg-color:#F5F7F2;
+  --navbar-color:#F0F0F0;
+  --card-color:#DAD7CD;
+  --heading-color:#2E4A3D;
+  --subheading-color:#47624F;
+  --text-color:#3A3A3A;
+  --title-color:black;
+  --icon-color:black;
+  --nav-shaddow:0 4px 6px -2px rgba(0,0,0,0.15);
+  --box-shaddow:0 4px 20px rgba(0,0,0,0.1);
+}
+.dark-theme{
+  --bg-color:#1E1E1E;
+  --navbar-color:#344E41;
+  --card-color:#2A3B2E;
+  --heading-color:#D6EFD8;
+  --subheading-color:#B5C9B8;
+  --text-color:#E8E8E8;
+  --title-color:white;
+  --icon-color:white;
+  --nav-shaddow:0 4px 12px rgba(0,0,0,0.6);
+  --box-shaddow:0 6px 16px rgba(0,0,0,0.7);
+}
+
+.container{
+  padding:20px;
+  display: flex;
+  flex-direction: row;
+  /* align-items:center; */
+  /* justify-items: center; */
+  height:35rem;
+  width:auto;
+  background-color:VAR(--bg-color);
+  
+  
+}
+
+.res{
+  height:500px;
+  width:40%;
+  border-radius: 12px;
+  background-color: var(--card-color);
+  backdrop-filter: blur(10px);
+  padding:20px;
+  border-radius: 12px;
+  box-shadow:var(--box-shaddow);
+ 
+}
